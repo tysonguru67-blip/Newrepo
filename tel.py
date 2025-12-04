@@ -9,7 +9,7 @@ from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, fil
 # CONFIGURATION
 # ---------------------------
 BOT_TOKEN =  os.getenv("BOT_TOKEN")
-STORAGE_CHANNEL_ID = os.getenv("STORAGE_CHANNEL_ID") # 🔴 REPLACE WITH YOUR CHANNEL ID (e.g., -1001234567890)
+STORAGE_CHANNEL_ID = "-1001234567890"  # 🔴 REPLACE WITH YOUR CHANNEL ID (e.g., -1001234567890)
 DB_FILE = "gamified_db.json"
 upload_state = {}
 batch_upload_state = {}
